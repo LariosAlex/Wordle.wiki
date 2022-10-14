@@ -5,3 +5,17 @@ Diagrama de Flujo
 ![Diagrama de Flujo Worddle](https://user-images.githubusercontent.com/95907360/195871570-81cbf04b-1e81-4ec1-b830-12b198ca3677.jpg)
 
 [urlDiagramaDeFlujoWordle.txt](https://github.com/LariosAlex/WordleAPU/files/9787278/urlDiagramaDeFlujoWordle.txt)
+
+Paguina Principal
+
+![pagina_principal drawio](https://user-images.githubusercontent.com/96046002/195874473-d9b09e59-3002-4e71-b9eb-6ce7801148df.png)
+
+[paguina_principal.txt](https://github.com/LariosAlex/WordleAPU/files/9787378/paguina_principal.txt)
+
+Paguina Joc
+
+![paguina_joc drawio](https://user-images.githubusercontent.com/96046002/195874581-4118f8d5-d591-4f7c-bdb6-cc6722d0f314.png)
+
+[paguina_joc.txt](https://github.com/LariosAlex/WordleAPU/files/9787382/paguina_joc.txt)
+
+
