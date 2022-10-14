@@ -19,6 +19,11 @@ Diagrama de Flux
 
 [urlDiagramaDeFlujoWordle.txt](https://github.com/LariosAlex/WordleAPU/files/9787278/urlDiagramaDeFlujoWordle.txt)
 
+Format paguines
+
+[fluxe.txt](https://github.com/LariosAlex/WordleAPU/files/9787584/fluxe.txt)
+
+
 Pagina Principal
 
 ![pagina_principal drawio](https://user-images.githubusercontent.com/96046002/195874473-d9b09e59-3002-4e71-b9eb-6ce7801148df.png)
