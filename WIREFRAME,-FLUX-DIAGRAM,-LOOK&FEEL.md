@@ -21,8 +21,9 @@ Diagrama de Flux
 
 Format paguines
 
-[fluxe.txt](https://github.com/LariosAlex/WordleAPU/files/9787584/fluxe.txt)
+![WireframeFluxe](https://user-images.githubusercontent.com/95907360/196465012-263aeca4-3ac9-4ccc-90ae-f96bfadb6140.jpg)
 
+[fluxe.txt](https://github.com/LariosAlex/WordleAPU/files/9811680/fluxe.txt)
 
 Pagina Principal
 
