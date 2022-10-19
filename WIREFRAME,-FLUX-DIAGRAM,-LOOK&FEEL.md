@@ -1,5 +1,17 @@
 Welcome to the WordleAPU wiki!
 
+Pagina Principal
+
+![pagina_principal drawio](https://user-images.githubusercontent.com/96046002/195874473-d9b09e59-3002-4e71-b9eb-6ce7801148df.png)
+
+[paguina_principal.txt](https://github.com/LariosAlex/WordleAPU/files/9787378/paguina_principal.txt)
+
+Pagina Joc
+
+![paguina_joc drawio](https://user-images.githubusercontent.com/96046002/195874581-4118f8d5-d591-4f7c-bdb6-cc6722d0f314.png)
+
+[paguina_joc.txt](https://github.com/LariosAlex/WordleAPU/files/9787382/paguina_joc.txt)
+
 Paleta de colors:
 
 https://coolors.co/3f3f37-d6d6b1-494331-878472-de541e
@@ -25,16 +37,5 @@ Format paguines
 
 [fluxe.txt](https://github.com/LariosAlex/WordleAPU/files/9811680/fluxe.txt)
 
-Pagina Principal
-
-![pagina_principal drawio](https://user-images.githubusercontent.com/96046002/195874473-d9b09e59-3002-4e71-b9eb-6ce7801148df.png)
-
-[paguina_principal.txt](https://github.com/LariosAlex/WordleAPU/files/9787378/paguina_principal.txt)
-
-Pagina Joc
-
-![paguina_joc drawio](https://user-images.githubusercontent.com/96046002/195874581-4118f8d5-d591-4f7c-bdb6-cc6722d0f314.png)
-
-[paguina_joc.txt](https://github.com/LariosAlex/WordleAPU/files/9787382/paguina_joc.txt)
 
 
