@@ -37,5 +37,14 @@ Format paguines
 
 [fluxe.txt](https://github.com/LariosAlex/WordleAPU/files/9811680/fluxe.txt)
 
+Sistema de punts:
+
+encerts * 1 * 100
+encerts * 0,8 * 100
+encerts * 0,6 * 100
+encerts * 0,4 * 100
+encerts * 0,2 * 100
+encerts * 0,1 * 100
+Si adivina la palabra + 100
 
 
