@@ -38,6 +38,7 @@ Format paguines
 [fluxe.txt](https://github.com/LariosAlex/WordleAPU/files/9811680/fluxe.txt)
 
 Sistema de punts:
+
 El sistema de punt funciona de tal forma que bonifica el fet d'encertar més lletres als primers intents que al final, a més bonifica el fet d'endevinar la paraula. Així funcionària:
 
 Fila 1 => Numero_Lletres_Encertades * 1 * 100
