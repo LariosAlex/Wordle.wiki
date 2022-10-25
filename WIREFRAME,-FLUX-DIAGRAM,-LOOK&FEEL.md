@@ -8,9 +8,9 @@ Pagina Principal
 
 Pagina Joc
 
-![paguina_joc drawio](https://user-images.githubusercontent.com/96046002/195874581-4118f8d5-d591-4f7c-bdb6-cc6722d0f314.png)
+![joc](https://user-images.githubusercontent.com/96046002/197828205-f506b4c0-2a51-474c-9753-a1004533672c.jpg)
 
-[paguina_joc.txt](https://github.com/LariosAlex/WordleAPU/files/9787382/paguina_joc.txt)
+[paguina_joc.txt](https://github.com/LariosAlex/WordleAPU/files/9862145/paguina_joc.txt)
 
 Paleta de colors:
 
