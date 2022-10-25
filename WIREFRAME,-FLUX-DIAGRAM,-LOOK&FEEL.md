@@ -2,9 +2,9 @@ Welcome to the WordleAPU wiki!
 
 Pagina Principal
 
-![pagina_principal drawio](https://user-images.githubusercontent.com/96046002/195874473-d9b09e59-3002-4e71-b9eb-6ce7801148df.png)
+![index](https://user-images.githubusercontent.com/96046002/197826841-5a0496f6-8f1e-4a4f-9653-d8b19ae533cd.jpg)
 
-[paguina_principal.txt](https://github.com/LariosAlex/WordleAPU/files/9787378/paguina_principal.txt)
+[paguina_principal.txt](https://github.com/LariosAlex/WordleAPU/files/9862099/paguina_principal.txt)
 
 Pagina Joc
 
