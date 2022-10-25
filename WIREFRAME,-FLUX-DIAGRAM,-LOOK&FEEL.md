@@ -12,6 +12,10 @@ Pagina Joc
 
 [paguina_joc.txt](https://github.com/LariosAlex/WordleAPU/files/9862145/paguina_joc.txt)
 
+Pagina Win
+
+Pagina Lose
+
 Paleta de colors:
 
 https://coolors.co/3f3f37-d6d6b1-494331-878472-de541e
