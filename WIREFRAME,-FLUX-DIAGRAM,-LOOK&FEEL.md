@@ -53,6 +53,4 @@ Fila 5 => Numero_Lletres_Encertades* 0,2 * 100
 
 Fila 6 => Numero_Lletres_Encertades* 0,1 * 100
 
-Si endevina la paraula es sumaran 100 punts al total.
-
 
