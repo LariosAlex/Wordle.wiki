@@ -14,6 +14,10 @@ Pagina Joc
 
 Pagina Win
 
+![win](https://user-images.githubusercontent.com/96046002/197832008-1e3d9bd1-3b4f-41c4-996b-68d2ca0defad.jpg)
+
+[win.txt](https://github.com/LariosAlex/WordleAPU/files/9862245/win.txt)
+
 Pagina Lose
 
 Paleta de colors:
