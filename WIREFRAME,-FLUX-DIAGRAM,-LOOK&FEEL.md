@@ -26,6 +26,8 @@ Pagina Lose
 
 Paleta de colors:
 
+![paleta](https://user-images.githubusercontent.com/96046002/197999621-af0b2b9e-68a5-4b24-8c7b-1fa75c327631.png)
+
 https://coolors.co/3f3f37-d6d6b1-494331-878472-de541e
 
 Look & Feel:
