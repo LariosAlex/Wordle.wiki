@@ -14,11 +14,15 @@ Pagina Joc
 
 Pagina Win
 
-![win](https://user-images.githubusercontent.com/96046002/197832008-1e3d9bd1-3b4f-41c4-996b-68d2ca0defad.jpg)
+![win](https://user-images.githubusercontent.com/96046002/197996063-f5fa437b-daeb-4d10-a0c3-857dfb53e6c2.jpg)
 
-[win.txt](https://github.com/LariosAlex/WordleAPU/files/9862245/win.txt)
+[win.txt](https://github.com/LariosAlex/WordleAPU/files/9868323/win.txt)
 
 Pagina Lose
+
+![lose](https://user-images.githubusercontent.com/96046002/197999383-c3c32920-fd4f-4251-9c0e-e848eddc65c5.jpg)
+
+[lose.txt](https://github.com/LariosAlex/WordleAPU/files/9868422/lose.txt)
 
 Paleta de colors:
 
