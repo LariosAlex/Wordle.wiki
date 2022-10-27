@@ -2,15 +2,15 @@ Welcome to the WordleAPU wiki!
 
 Pagina Principal
 
-![index](https://user-images.githubusercontent.com/96046002/197826841-5a0496f6-8f1e-4a4f-9653-d8b19ae533cd.jpg)
+![index](https://user-images.githubusercontent.com/96046002/198269934-37348a2d-41ee-4cb8-9ed1-91143bf8f075.jpg)
 
-[paguina_principal.txt](https://github.com/LariosAlex/WordleAPU/files/9862099/paguina_principal.txt)
+[paguina_principal.txt](https://github.com/LariosAlex/WordleAPU/files/9878756/paguina_principal.txt)
 
 Pagina Joc
 
-![joc](https://user-images.githubusercontent.com/96046002/197828205-f506b4c0-2a51-474c-9753-a1004533672c.jpg)
+![joc](https://user-images.githubusercontent.com/96046002/198269986-52116e0c-9e46-42e0-9fc2-001f6f34e143.jpg)
 
-[paguina_joc.txt](https://github.com/LariosAlex/WordleAPU/files/9862145/paguina_joc.txt)
+[paguina_joc.txt](https://github.com/LariosAlex/WordleAPU/files/9878757/paguina_joc.txt)
 
 Pagina Win
 
