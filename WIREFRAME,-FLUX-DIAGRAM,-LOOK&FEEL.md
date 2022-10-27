@@ -34,10 +34,6 @@ Look & Feel:
 
 ![image](https://user-images.githubusercontent.com/73888203/195878590-caddcb9b-bacb-45b9-978e-a06dc4632b1e.png)
 
-* Style:
-
-![image](https://user-images.githubusercontent.com/73888203/195878932-562d32b9-5236-4591-8b9b-5c2a930a4283.png)
-
 
 Diagrama de Flux
 
