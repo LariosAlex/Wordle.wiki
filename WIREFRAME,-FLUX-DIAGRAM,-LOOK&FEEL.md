@@ -61,18 +61,28 @@ Format paguines
 
 Sistema de punts:
 
-El sistema de punt funciona de tal forma que bonifica el fet d'encertar més lletres als primers intents que al final, a més bonifica el fet d'endevinar la paraula. Així funcionària:
+El sistema de punt funciona de tal forma que bonifica el fet d'encertar més lletres als primers intents que al final, a més quant fas menys temps. Si perds la partida, rebras 0 punts.
+Així funcionària:
 
-Fila 1 => Numero_Lletres_Encertades * 1 * 100
+    puntuació + 
 
-Fila 2 => Numero_Lletres_Encertades * 0,8 * 100
+    Fila 1 => Numero_Lletres_Encertades * 1 * 100
 
-Fila 3 => Numero_Lletres_Encertades* 0,6 * 100
+    Fila 2 => Numero_Lletres_Encertades * 0,8 * 100
 
-Fila 4 => Numero_Lletres_Encertades* 0,4 * 100
+    Fila 3 => Numero_Lletres_Encertades* 0,6 * 100
 
-Fila 5 => Numero_Lletres_Encertades* 0,2 * 100
+    Fila 4 => Numero_Lletres_Encertades* 0,4 * 100
 
-Fila 6 => Numero_Lletres_Encertades* 0,1 * 100
+    Fila 5 => Numero_Lletres_Encertades* 0,2 * 100
 
+    Fila 6 => Numero_Lletres_Encertades* 0,1 * 100
+
+A tot això se li sumaria la següent fórmula respecte al temps:
+
+    puntuació + 
+
+    500 - minuts * 60 + segons
+
+Si al final d'això dona negativa, la puntuació per temps passarà a ser de 0.
 
