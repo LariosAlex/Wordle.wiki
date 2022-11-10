@@ -55,9 +55,9 @@ Diagrama de Flux
 
 Format paguines
 
-![flux](https://user-images.githubusercontent.com/96046002/198277242-3ad3a75d-bdb2-40e4-b528-bb95c3f6b373.jpg)
+![flux](https://user-images.githubusercontent.com/96046002/201098487-a39ebda2-919c-4ecb-a1e0-69bed41ecb47.jpg)
 
-[fluxe.txt](https://github.com/LariosAlex/WordleAPU/files/9879077/fluxe.txt)
+[flux.txt](https://github.com/LariosAlex/WordleAPU/files/9980876/flux.txt)
 
 Sistema de punts:
 
