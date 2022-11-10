@@ -2,27 +2,39 @@ Welcome to the WordleAPU wiki!
 
 Pagina Principal
 
-![index](https://user-images.githubusercontent.com/96046002/198269934-37348a2d-41ee-4cb8-9ed1-91143bf8f075.jpg)
+![index](https://user-images.githubusercontent.com/96046002/201097956-a3d2a905-386d-496d-98ba-cf88dd3b47cc.jpg)
 
-[paguina_principal.txt](https://github.com/LariosAlex/WordleAPU/files/9878756/paguina_principal.txt)
+[index.txt](https://github.com/LariosAlex/WordleAPU/files/9980856/index.txt)
 
 Pagina Joc
 
-![joc](https://user-images.githubusercontent.com/96046002/198269986-52116e0c-9e46-42e0-9fc2-001f6f34e143.jpg)
+![joc](https://user-images.githubusercontent.com/96046002/201098096-8dcb8c43-2dbe-486a-b852-4ec5c0e0e842.jpg)
 
-[paguina_joc.txt](https://github.com/LariosAlex/WordleAPU/files/9878757/paguina_joc.txt)
+[paguina_joc.txt](https://github.com/LariosAlex/WordleAPU/files/9980859/paguina_joc.txt)
 
 Pagina Win
 
-![win](https://user-images.githubusercontent.com/96046002/198275520-df0a62c8-24f4-41a2-8ac7-5f86eebd31bf.jpg)
+![win](https://user-images.githubusercontent.com/96046002/201098162-570f9be1-c8f9-4f7d-94ee-81394d395fc6.jpg)
 
-[win.txt](https://github.com/LariosAlex/WordleAPU/files/9878980/win.txt)
+[win.txt](https://github.com/LariosAlex/WordleAPU/files/9980862/win.txt)
 
 Pagina Lose
 
-![lose](https://user-images.githubusercontent.com/96046002/198275542-117e109d-021c-4571-849d-46918a02a982.jpg)
+![lose](https://user-images.githubusercontent.com/96046002/201098201-f005d2f7-607c-4859-bd08-d8f7654943a0.jpg)
 
-[lose.txt](https://github.com/LariosAlex/WordleAPU/files/9878982/lose.txt)
+[lose.txt](https://github.com/LariosAlex/WordleAPU/files/9980864/lose.txt)
+
+Pagina Ranking
+
+![rank](https://user-images.githubusercontent.com/96046002/201098290-ca6b9788-50f1-4353-81e0-20798156b2b2.jpg)
+
+[rank.txt](https://github.com/LariosAlex/WordleAPU/files/9980866/rank.txt)
+
+Boto Reset
+
+![reset](https://user-images.githubusercontent.com/96046002/201098392-2e135cd9-4ed4-425d-a2ab-0919e417b568.jpg)
+
+[reset.txt](https://github.com/LariosAlex/WordleAPU/files/9980871/reset.txt)
 
 Paleta de colors:
 
